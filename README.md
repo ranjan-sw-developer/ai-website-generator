@@ -2,9 +2,6 @@
 
 > **Generate, Edit, and Explore designs with AI — and export production-ready code instantly.**
 
-![AI Website Generator Screenshot](./Screenshot%202025-10-15%20110544.png)
-![AI Website Generator Editor](./Screenshot%202025-10-15%20110801.png)
-
 ---
 
 ## 🚀 Overview
@@ -46,7 +43,7 @@ Users can **edit**, **customize**, and **export** the generated HTML/CSS/JS code
 ### Workspace Dashboard
 
 Users can create and manage projects, describe page ideas, and generate designs instantly.  
-![Workspace Screenshot](./Screenshot%202025-10-15%20110548.png)
+![Workspace Screenshot](./Screenshot%202025-10-15%20110544.png)
 
 ### Playground Editor
 
