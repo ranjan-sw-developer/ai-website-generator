@@ -97,7 +97,6 @@ function ImageSettingSection({ selectedEl }: Props) {
         isPublished: true,
       });
 
-      console.log("Image", imageRef?.url);
       //@ts-ignore
       selectedEl.setAttribute("src", imageRef?.url + "?tr=");
       setLoading(false);
